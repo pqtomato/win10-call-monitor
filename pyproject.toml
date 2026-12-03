@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "win10-call-monitor"
+version = "1.0.0"
+description = "Windows monitor for an authorized Android call queue terminal"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.optional-dependencies]
+build = ["pyinstaller==6.20.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
